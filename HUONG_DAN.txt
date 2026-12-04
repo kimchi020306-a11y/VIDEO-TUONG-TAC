@@ -1,0 +1,6 @@
+VƯƠNG QUỐC XÁC SUẤT – VIDEO TƯƠNG TÁC
+1. Giải nén toàn bộ ZIP. Mở index.html bằng Chrome hoặc Edge. Giữ video.mp4 cùng thư mục.
+2. Đưa index.html và video.mp4 lên cùng thư mục gốc của kho GitHub Pages. Không tải ZIP lên thay cho hai tệp đã giải nén.
+3. Video dừng ở 13,7s và 39,1s. Hai câu hỏi có phản hồi và cho thử lại. Không tính điểm.
+4. Nút cuối video hiện hướng dẫn chuyển sang trò chơi Cổng tri thức. Để chuyển trực tiếp, mở index.html bằng trình soạn thảo và điền đường dẫn trò chơi vào biến NEXT_URL (hiện để trống).
+5. Không cần tài khoản hoặc kết nối mạng khi mở hai tệp trên máy. 
